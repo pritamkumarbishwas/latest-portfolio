@@ -1,37 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">AI Interview Coach dashboard</title>
+  <desc id="description">A resume-aware AI interview session with a live question, answer timer, and candidate scorecard.</desc>
+
   <rect width="1280" height="720" fill="#111315"/>
-  <circle cx="1080" cy="120" r="260" fill="#ef6a47" fill-opacity="0.14"/>
-  <rect x="80" y="80" width="1120" height="560" rx="20" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
-  <rect x="120" y="120" width="720" height="480" rx="16" fill="#0d0f11" stroke="#34383d" stroke-width="2"/>
-  <rect x="156" y="156" width="648" height="56" rx="10" fill="#24272b"/>
-  <circle cx="184" cy="184" r="8" fill="#ef6a47"/>
-  <circle cx="212" cy="184" r="8" fill="#747980"/>
-  <circle cx="240" cy="184" r="8" fill="#747980"/>
-  <rect x="156" y="238" width="390" height="180" rx="12" fill="#17191c" stroke="#34383d"/>
-  <rect x="188" y="272" width="326" height="18" rx="9" fill="#e7e7e4" fill-opacity="0.82"/>
-  <rect x="188" y="312" width="260" height="12" rx="6" fill="#858a91"/>
-  <rect x="188" y="346" width="300" height="12" rx="6" fill="#858a91"/>
-  <rect x="188" y="380" width="220" height="12" rx="6" fill="#858a91"/>
-  <rect x="574" y="238" width="230" height="180" rx="12" fill="#17191c" stroke="#34383d"/>
-  <circle cx="689" cy="306" r="42" fill="#ef6a47" fill-opacity="0.16" stroke="#ef6a47" stroke-width="3"/>
-  <path d="M689 282V330M665 306H713" stroke="#ef6a47" stroke-width="8" stroke-linecap="round"/>
-  <rect x="620" y="374" width="138" height="12" rx="6" fill="#858a91"/>
-  <rect x="156" y="446" width="648" height="116" rx="12" fill="#17191c" stroke="#34383d"/>
-  <rect x="188" y="478" width="92" height="18" rx="9" fill="#ef6a47"/>
-  <rect x="188" y="518" width="584" height="12" rx="6" fill="#858a91"/>
-  <rect x="884" y="120" width="276" height="480" rx="16" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
-  <text x="916" y="174" fill="#e7e7e4" font-family="Arial, sans-serif" font-size="20" font-weight="700">INTERVIEW SCORECARD</text>
-  <rect x="916" y="220" width="212" height="10" rx="5" fill="#3d4146"/>
-  <rect x="916" y="220" width="169" height="10" rx="5" fill="#ef6a47"/>
-  <text x="916" y="260" fill="#858a91" font-family="Arial, sans-serif" font-size="17">Communication</text>
-  <rect x="916" y="288" width="212" height="10" rx="5" fill="#3d4146"/>
-  <rect x="916" y="288" width="188" height="10" rx="5" fill="#ef6a47"/>
-  <text x="916" y="328" fill="#858a91" font-family="Arial, sans-serif" font-size="17">Technical depth</text>
-  <rect x="916" y="356" width="212" height="10" rx="5" fill="#3d4146"/>
-  <rect x="916" y="356" width="148" height="10" rx="5" fill="#ef6a47"/>
-  <text x="916" y="396" fill="#858a91" font-family="Arial, sans-serif" font-size="17">Role knowledge</text>
-  <circle cx="1022" cy="494" r="66" fill="#ef6a47" fill-opacity="0.12" stroke="#ef6a47" stroke-width="4"/>
-  <text x="1022" y="488" fill="#e7e7e4" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle">AI</text>
-  <text x="1022" y="522" fill="#858a91" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">ADVISORY</text>
-  <text x="120" y="680" fill="#e7e7e4" font-family="Arial, sans-serif" font-size="42" font-weight="700">AI Interview Coach</text>
+  <circle cx="1110" cy="82" r="220" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="116" cy="640" r="180" fill="#ef6a47" fill-opacity="0.06"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+
+  <rect x="64" y="64" width="1152" height="76" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V140H64Z" fill="#1d2023"/>
+  <circle cx="104" cy="102" r="7" fill="#ef6a47"/>
+  <circle cx="128" cy="102" r="7" fill="#777c82"/>
+  <circle cx="152" cy="102" r="7" fill="#777c82"/>
+
+  <rect x="184" y="86" width="36" height="36" rx="10" fill="#ef6a47"/>
+  <path d="M202 95V113M193 104H211" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <text x="232" y="111" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">AI Interview Coach</text>
+
+  <rect x="956" y="88" width="220" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <circle cx="976" cy="105" r="6" fill="#70c89a"/>
+  <text x="992" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Interview in progress</text>
+
+  <rect x="96" y="164" width="760" height="460" rx="18" fill="#0f1113" stroke="#34383d" stroke-width="2"/>
+
+  <text x="128" y="210" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">TECHNICAL ROUND</text>
+  <text x="128" y="250" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Describe a challenging project</text>
+  <text x="128" y="284" fill="#b2b6bb" font-family="Arial, Helvetica, sans-serif" font-size="17">Tell us how you approached the problem, trade-offs, and outcome.</text>
+
+  <rect x="128" y="318" width="696" height="194" rx="14" fill="#17191c" stroke="#34383d" stroke-width="2"/>
+  <circle cx="158" cy="350" r="7" fill="#ef6a47"/>
+  <text x="176" y="356" fill="#d9dad7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Your answer</text>
+  <text x="158" y="397" fill="#d4d6d8" font-family="Arial, Helvetica, sans-serif" font-size="16">In my recent project, I redesigned the API workflow to reduce...</text>
+  <rect x="158" y="416" width="548" height="8" rx="4" fill="#34383d"/>
+  <rect x="158" y="416" width="430" height="8" rx="4" fill="#858b92"/>
+  <text x="158" y="462" fill="#8f949a" font-family="Arial, Helvetica, sans-serif" font-size="14">Resume context linked · 2 key skills detected</text>
+  <rect x="158" y="478" width="12" height="12" rx="3" fill="#70c89a"/>
+  <text x="178" y="489" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Listening</text>
+
+  <rect x="128" y="534" width="696" height="58" rx="12" fill="#24272b"/>
+  <rect x="128" y="534" width="5" height="58" rx="2" fill="#ef6a47"/>
+  <text x="152" y="558" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">TIME REMAINING</text>
+  <text x="152" y="579" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">03:42</text>
+  <rect x="280" y="556" width="520" height="10" rx="5" fill="#3d4146"/>
+  <rect x="280" y="556" width="368" height="10" rx="5" fill="#ef6a47"/>
+
+  <rect x="880" y="164" width="304" height="460" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="912" y="208" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Interview scorecard</text>
+  <rect x="912" y="224" width="240" height="1" fill="#3d4146"/>
+
+  <text x="912" y="262" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15">Communication</text>
+  <text x="1124" y="262" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">82%</text>
+  <rect x="912" y="278" width="240" height="8" rx="4" fill="#34383d"/>
+  <rect x="912" y="278" width="197" height="8" rx="4" fill="#ef6a47"/>
+
+  <text x="912" y="326" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15">Technical depth</text>
+  <text x="1124" y="326" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">78%</text>
+  <rect x="912" y="342" width="240" height="8" rx="4" fill="#34383d"/>
+  <rect x="912" y="342" width="187" height="8" rx="4" fill="#ef6a47"/>
+
+  <text x="912" y="390" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15">Role knowledge</text>
+  <text x="1124" y="390" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">70%</text>
+  <rect x="912" y="406" width="240" height="8" rx="4" fill="#34383d"/>
+  <rect x="912" y="406" width="168" height="8" rx="4" fill="#ef6a47"/>
+
+  <text x="912" y="454" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15">Overall readiness</text>
+  <circle cx="1032" cy="538" r="64" fill="#111315" stroke="#34383d" stroke-width="8"/>
+  <path d="M1032 474A64 64 0 1 1 975 516" fill="none" stroke="#ef6a47" stroke-width="8" stroke-linecap="round"/>
+  <text x="1032" y="532" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">77</text>
+  <text x="1032" y="558" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">STRONG</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">MOCK INTERVIEWS · STRUCTURED SCORECARDS · HUMAN DECISIONS</text>
 </svg>
