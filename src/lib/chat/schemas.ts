@@ -42,6 +42,7 @@ const projectSchema = z.strictObject({
   cover: z.string().min(1).optional(),
   period: z.string().min(1).optional(),
   liveUrl: z.url().optional(),
+  repoUrl: z.url().optional(),
   links: z.array(linkSchema).optional(),
   techStack: z.array(z.string().min(1)).min(1),
   highlights: z.array(z.string().min(1)).min(1),
