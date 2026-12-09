@@ -180,6 +180,34 @@
       ]
     },
     {
+      "title": "AI Interview Coach",
+      "slug": "ai-interview-coach",
+      "summary": "AI-powered interview practice and recruiting platform with resume-aware mock interviews, structured candidate screening, and human-reviewed hiring decisions.",
+      "cover": "/work/ai-interview-coach.svg",
+      "liveUrl": "https://ai-interview-coach-eight-delta.vercel.app/",
+      "repoUrl": "https://github.com/pritamkumarbishwas/ai-interview-coach",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "MongoDB",
+        "Groq",
+        "OpenAI",
+        "Qdrant",
+        "Docker"
+      ],
+      "highlights": [
+        "Built two connected workflows for candidate resume-aware practice and recruiter-led structured screening on one shared platform.",
+        "Generated interview questions and evaluations with Groq/OpenAI, local FastEmbed embeddings, and Qdrant RAG retrieval grounded in role knowledge.",
+        "Implemented timed guest interviews with consent, device checks, camera/screen recordings, transcription, and advisory integrity signals.",
+        "Created reusable templates, rubric-based scorecards, shortlist rankings, funnel analytics, shadow comparisons, and human-recorded hiring decisions.",
+        "Secured owner-scoped requisitions, staff roles, JWT sessions, hashed invitation tokens, resume access, and role-based API boundaries.",
+        "Designed production workflows for GridFS resume and recording storage, MongoDB background jobs, audit logs, retention, data erasure, and ATS webhooks."
+      ]
+    },
+    {
       "title": "Clinic Voice Agent",
       "slug": "clinic-voice-agent",
       "summary": "Real-time Hindi/Hinglish voice receptionist for clinics, with LiveKit conversations, verified appointment management, call analysis, and an authenticated admin dashboard.",
