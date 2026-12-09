@@ -1,40 +1,119 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title description">
-  <title id="title">Algo Trader market dashboard</title>
-  <desc id="description">Trading charts and market indicators showing signals and portfolio data.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131316"/>
-      <stop offset="1" stop-color="#0a0a0b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="1060" cy="140" r="240" fill="#ff5a36" opacity="0.16"/>
-  <g stroke="#27272a" stroke-width="1">
-    <line x1="0" y1="540" x2="1280" y2="540"/>
-    <line x1="0" y1="420" x2="1280" y2="420"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
+  <title id="title">Algo stock trading terminal</title>
+  <desc id="description">A stock-market trading terminal showing live charts, trading signals, order placement, open positions, and portfolio performance.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1080" cy="100" r="240" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="90" cy="650" r="190" fill="#ef6a47" fill-opacity="0.05"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <rect x="96" y="88" width="36" height="36" rx="10" fill="#ef6a47"/>
+  <path d="M106 112L114 104L122 108L116 96" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="109" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Algo Trader</text>
+
+  <rect x="930" y="88" width="254" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <circle cx="952" cy="105" r="6" fill="#70c89a"/>
+  <text x="968" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Market open · Live</text>
+
+  <rect x="96" y="160" width="220" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="198" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">WATCHLIST</text>
+
+  <rect x="128" y="224" width="156" height="64" rx="12" fill="#ef6a47" fill-opacity="0.12" stroke="#ef6a47"/>
+  <text x="144" y="250" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">NIFTY 50</text>
+  <text x="144" y="274" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">24,813.45</text>
+  <text x="268" y="274" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">+0.62%</text>
+
+  <rect x="128" y="300" width="156" height="64" rx="12" fill="#1d2023"/>
+  <text x="144" y="326" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">RELIANCE</text>
+  <text x="144" y="350" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">₹3,122.40</text>
+  <text x="268" y="350" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">+1.84%</text>
+
+  <rect x="128" y="376" width="156" height="64" rx="12" fill="#1d2023"/>
+  <text x="144" y="402" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">HDFCBANK</text>
+  <text x="144" y="426" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">₹1,672.75</text>
+  <text x="268" y="426" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">+1.78%</text>
+
+  <rect x="128" y="452" width="156" height="64" rx="12" fill="#1d2023"/>
+  <text x="144" y="478" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">TCS</text>
+  <text x="144" y="502" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">₹4,184.20</text>
+  <text x="268" y="502" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">-0.34%</text>
+
+  <rect x="128" y="528" width="156" height="64" rx="12" fill="#1d2023"/>
+  <text x="144" y="554" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">BANKNIFTY</text>
+  <text x="144" y="578" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">52,116.80</text>
+  <text x="268" y="578" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">+0.88%</text>
+
+  <rect x="332" y="160" width="596" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="364" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">RELIANCE INDUSTRIES · 5m</text>
+  <text x="364" y="228" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">₹3,122.40</text>
+  <text x="456" y="228" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">+56.30 (+1.84%)</text>
+
+  <g stroke="#292d31" stroke-width="1">
+    <line x1="364" y1="276" x2="896" y2="276"/>
+    <line x1="364" y1="344" x2="896" y2="344"/>
+    <line x1="364" y1="412" x2="896" y2="412"/>
+    <line x1="364" y1="480" x2="896" y2="480"/>
   </g>
-  <g stroke="#ff5a36" stroke-width="6" stroke-linecap="round">
-    <line x1="200" y1="380" x2="200" y2="240"/>
-    <line x1="320" y1="420" x2="320" y2="300"/>
-    <line x1="440" y1="360" x2="440" y2="200"/>
-    <line x1="560" y1="440" x2="560" y2="320"/>
-    <line x1="680" y1="380" x2="680" y2="240"/>
-    <line x1="800" y1="320" x2="800" y2="180"/>
-    <line x1="920" y1="400" x2="920" y2="260"/>
-    <line x1="1040" y1="340" x2="1040" y2="200"/>
+
+  <g stroke="#70c89a" stroke-width="4">
+    <line x1="406" y1="430" x2="406" y2="494"/>
+    <line x1="470" y1="400" x2="470" y2="462"/>
+    <line x1="534" y1="370" x2="534" y2="434"/>
+    <line x1="598" y1="346" x2="598" y2="408"/>
+    <line x1="662" y1="310" x2="662" y2="372"/>
   </g>
-  <g fill="#ff5a36">
-    <rect x="176" y="280" width="48" height="80" rx="6" opacity="0.9"/>
-    <rect x="296" y="340" width="48" height="60" rx="6" opacity="0.6"/>
-    <rect x="416" y="240" width="48" height="90" rx="6" opacity="0.9"/>
-    <rect x="536" y="360" width="48" height="60" rx="6" opacity="0.5"/>
-    <rect x="656" y="280" width="48" height="80" rx="6" opacity="0.85"/>
-    <rect x="776" y="220" width="48" height="80" rx="6" opacity="0.65"/>
-    <rect x="896" y="300" width="48" height="80" rx="6" opacity="0.9"/>
-    <rect x="1016" y="240" width="48" height="80" rx="6" opacity="0.55"/>
+  <g fill="#70c89a">
+    <rect x="394" y="446" width="24" height="34" rx="4"/>
+    <rect x="458" y="414" width="24" height="34" rx="4"/>
+    <rect x="522" y="386" width="24" height="34" rx="4"/>
+    <rect x="586" y="362" width="24" height="32" rx="4"/>
+    <rect x="650" y="326" width="24" height="32" rx="4"/>
   </g>
-  <polyline points="200,460 320,440 440,470 560,430 680,450 800,410 920,430 1040,390"
-    fill="none" stroke="#f4f4f5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-  <text x="140" y="640" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="600" letter-spacing="1">Algo Trader</text>
+
+  <g stroke="#ef6a47" stroke-width="4">
+    <line x1="726" y1="344" x2="726" y2="410"/>
+    <line x1="790" y1="372" x2="790" y2="438"/>
+    <line x1="854" y1="328" x2="854" y2="396"/>
+  </g>
+  <g fill="#ef6a47">
+    <rect x="714" y="358" width="24" height="38" rx="4"/>
+    <rect x="778" y="386" width="24" height="38" rx="4"/>
+    <rect x="842" y="344" width="24" height="38" rx="4"/>
+  </g>
+
+  <path d="M406 480C470 454 534 426 598 390C662 352 726 376 790 404C828 418 842 344 854 344"
+        fill="none" stroke="#f2f2ef" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="364" y="504" width="532" height="82" rx="12" fill="#1d2023"/>
+  <text x="384" y="532" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">ALGO SIGNAL</text>
+  <text x="384" y="564" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">BUY · Momentum breakout</text>
+  <text x="878" y="564" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">Confidence 82%</text>
+
+  <rect x="944" y="160" width="240" height="464" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="972" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Place order</text>
+
+  <rect x="972" y="224" width="184" height="38" rx="19" fill="#24272b"/>
+  <rect x="972" y="224" width="92" height="38" rx="19" fill="#ef6a47"/>
+  <text x="1018" y="248" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">BUY</text>
+  <text x="1110" y="248" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">SELL</text>
+
+  <text x="972" y="292" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">QUANTITY</text>
+  <rect x="972" y="306" width="184" height="42" rx="10" fill="#111315" stroke="#34383d"/>
+  <text x="990" y="333" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">25 shares</text>
+
+  <text x="972" y="378" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ORDER TYPE</text>
+  <rect x="972" y="392" width="184" height="42" rx="10" fill="#111315" stroke="#34383d"/>
+  <text x="990" y="419" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Limit</text>
+
+  <text x="972" y="464" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LIMIT PRICE</text>
+  <rect x="972" y="478" width="184" height="42" rx="10" fill="#111315" stroke="#34383d"/>
+  <text x="990" y="505" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">₹3,118.00</text>
+
+  <rect x="972" y="548" width="184" height="48" rx="24" fill="#ef6a47"/>
+  <text x="1064" y="578" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Place buy order</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LIVE STOCK CHARTS · ALGO SIGNALS · SMART ORDER PLACEMENT</text>
 </svg>

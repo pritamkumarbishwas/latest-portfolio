@@ -1,36 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title description">
-  <title id="title">Momentify personalized content platform</title>
-  <desc id="description">Responsive Vue.js content cards with search, filtering, and personalized recommendations.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131316"/>
-      <stop offset="1" stop-color="#0a0a0b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="1060" cy="140" r="240" fill="#ff5a36" opacity="0.16"/>
-  <g stroke="#27272a" stroke-width="1">
-    <line x1="0" y1="540" x2="1280" y2="540"/>
-    <line x1="0" y1="420" x2="1280" y2="420"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
+  <title id="title">Momentify stock market platform</title>
+  <desc id="description">A stock-market dashboard showing live indices, market price charts, top movers, and personalized stock content.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1080" cy="100" r="230" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="90" cy="650" r="190" fill="#ef6a47" fill-opacity="0.05"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <rect x="96" y="88" width="36" height="36" rx="10" fill="#ef6a47"/>
+  <path d="M106 112L114 104L122 108L116 96" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="113" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Momentify</text>
+
+  <rect x="780" y="88" width="214" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <circle cx="800" cy="105" r="6" fill="#70c89a"/>
+  <text x="816" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Market open</text>
+  <rect x="1012" y="88" width="172" height="34" rx="17" fill="#ef6a47"/>
+  <text x="1098" y="111" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Search stocks</text>
+
+  <rect x="96" y="160" width="252" height="112" rx="16" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="120" y="188" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">NIFTY 50</text>
+  <text x="120" y="232" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">24,813.45</text>
+  <text x="252" y="230" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">+0.62%</text>
+
+  <rect x="364" y="160" width="252" height="112" rx="16" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="388" y="188" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">S&amp;P 500</text>
+  <text x="388" y="232" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">5,614.66</text>
+  <text x="520" y="230" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">+0.41%</text>
+
+  <rect x="632" y="160" width="252" height="112" rx="16" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="656" y="188" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SENSEX</text>
+  <text x="656" y="232" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">81,355.84</text>
+  <text x="788" y="230" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">+0.55%</text>
+
+  <rect x="900" y="160" width="284" height="112" rx="16" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="924" y="188" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">YOUR PORTFOLIO</text>
+  <text x="924" y="232" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">₹2,84,620</text>
+  <text x="1062" y="230" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">+₹8,420</text>
+
+  <rect x="96" y="292" width="788" height="332" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="326" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">RELIANCE INDUSTRIES</text>
+  <text x="128" y="358" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">₹3,122.40</text>
+  <text x="278" y="356" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">+1.84%</text>
+
+  <g stroke="#292d31" stroke-width="1">
+    <line x1="128" y1="406" x2="850" y2="406"/>
+    <line x1="128" y1="470" x2="850" y2="470"/>
+    <line x1="128" y1="534" x2="850" y2="534"/>
+    <line x1="128" y1="590" x2="850" y2="590"/>
   </g>
-  <g fill="#1c1c20" stroke="#3f3f46" stroke-width="2">
-    <rect x="160" y="200" width="220" height="220" rx="20"/>
-    <rect x="410" y="240" width="220" height="220" rx="20"/>
-    <rect x="660" y="180" width="220" height="220" rx="20"/>
-    <rect x="910" y="260" width="220" height="220" rx="20"/>
-  </g>
-  <g fill="#ff5a36">
-    <circle cx="270" cy="280" r="34" opacity="0.9"/>
-    <rect x="450" y="330" width="140" height="90" rx="12" opacity="0.7"/>
-    <path d="M 700 350 L 770 240 L 840 350 Z" opacity="0.55"/>
-    <circle cx="1020" cy="370" r="50" opacity="0.4"/>
-  </g>
-  <g stroke="#3f3f46" stroke-width="6" stroke-linecap="round">
-    <line x1="190" y1="390" x2="340" y2="390"/>
-    <line x1="440" y1="420" x2="590" y2="420"/>
-    <line x1="690" y1="370" x2="840" y2="370"/>
-    <line x1="940" y1="440" x2="1090" y2="440"/>
-  </g>
-  <text x="160" y="640" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="600" letter-spacing="1">Momentify</text>
+  <path d="M128 548L180 536L232 548L284 510L336 522L388 486L440 500L492 452L544 468L596 430L648 446L700 414L752 426L804 392L850 404"
+        fill="none" stroke="#ef6a47" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 548L180 536L232 548L284 510L336 522L388 486L440 500L492 452L544 468L596 430L648 446L700 414L752 426L804 392L850 404V590H128Z"
+        fill="#ef6a47" fill-opacity="0.08"/>
+
+  <rect x="900" y="292" width="284" height="332" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="928" y="326" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Top movers</text>
+
+  <text x="928" y="370" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">TCS</text>
+  <text x="928" y="394" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">₹4,184.20</text>
+  <text x="1156" y="382" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">+2.34%</text>
+  <rect x="928" y="410" width="228" height="1" fill="#34383d"/>
+
+  <text x="928" y="448" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">HDFC BANK</text>
+  <text x="928" y="472" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">₹1,672.75</text>
+  <text x="1156" y="460" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">+1.78%</text>
+  <rect x="928" y="488" width="228" height="1" fill="#34383d"/>
+
+  <text x="928" y="526" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">INFY</text>
+  <text x="928" y="550" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">₹1,917.10</text>
+  <text x="1156" y="538" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">+1.42%</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LIVE MARKETS · STOCK INSIGHTS · PERSONALIZED WATCHLIST</text>
 </svg>

@@ -1,33 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title description">
-  <title id="title">FortuneTalk communication platform</title>
-  <desc id="description">Chat, video, and astrology insight interface for the FortuneTalk mobile application.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131316"/>
-      <stop offset="1" stop-color="#0a0a0b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="1060" cy="140" r="240" fill="#ff5a36" opacity="0.16"/>
-  <g stroke="#27272a" stroke-width="1">
-    <line x1="0" y1="540" x2="1280" y2="540"/>
-    <line x1="0" y1="420" x2="1280" y2="420"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
-  </g>
-  <g fill="#1c1c20" stroke="#3f3f46" stroke-width="3">
-    <path d="M 170 210 h 320 a 24 24 0 0 1 24 24 v 140 a 24 24 0 0 1 -24 24 h -220 l -70 60 v -60 h -30 a 24 24 0 0 1 -24 -24 v -140 a 24 24 0 0 1 24 -24 z"/>
-    <path d="M 560 300 h 320 a 24 24 0 0 1 24 24 v 140 a 24 24 0 0 1 -24 24 h -30 v 60 l -70 -60 h -220 a 24 24 0 0 1 -24 -24 v -140 a 24 24 0 0 1 24 -24 z" opacity="0.75"/>
-  </g>
-  <g fill="#ff5a36">
-    <rect x="210" y="255" width="240" height="18" rx="9" opacity="0.9"/>
-    <rect x="210" y="295" width="180" height="18" rx="9" opacity="0.6"/>
-    <rect x="600" y="345" width="240" height="18" rx="9" opacity="0.75"/>
-    <rect x="600" y="385" width="150" height="18" rx="9" opacity="0.5"/>
-  </g>
-  <g>
-    <rect x="950" y="240" width="170" height="120" rx="18" fill="#1c1c20" stroke="#ff5a36" stroke-width="6"/>
-    <path d="M 1120 280 l 60 -34 v 96 l -60 -34 z" fill="#ff5a36"/>
-    <circle cx="1035" cy="300" r="26" fill="#ff5a36" opacity="0.85"/>
-  </g>
-  <text x="140" y="640" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="600" letter-spacing="1">FortuneTalk</text>
+  <title id="title">FortuneTalk astrology platform</title>
+  <desc id="description">Astrology consultation dashboard with birth chart, daily horoscope, and call or chat booking options.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1080" cy="100" r="240" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="90" cy="650" r="190" fill="#ef6a47" fill-opacity="0.05"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <circle cx="118" cy="100" r="20" fill="#ef6a47"/>
+  <path d="M118 82C110 94 110 108 118 118C126 108 126 94 118 82Z" fill="#fff"/>
+  <circle cx="118" cy="100" r="8" fill="#ef6a47"/>
+  <text x="150" y="109" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">FortuneTalk</text>
+
+  <rect x="940" y="88" width="244" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <text x="1062" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Find an astrologer</text>
+
+  <rect x="96" y="160" width="720" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="198" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">YOUR BIRTH CHART</text>
+
+  <circle cx="360" cy="390" r="146" fill="#17191c" stroke="#ef6a47" stroke-width="3"/>
+  <circle cx="360" cy="390" r="108" fill="none" stroke="#454a50" stroke-width="2"/>
+  <circle cx="360" cy="390" r="68" fill="none" stroke="#454a50" stroke-width="2"/>
+  <path d="M360 244V536M214 390H506M257 287L463 493M463 287L257 493" stroke="#454a50" stroke-width="2"/>
+
+  <circle cx="360" cy="390" r="16" fill="#ef6a47"/>
+  <circle cx="360" cy="244" r="11" fill="#f5c663"/>
+  <circle cx="463" cy="287" r="11" fill="#70c89a"/>
+  <circle cx="506" cy="390" r="11" fill="#ef6a47"/>
+  <circle cx="463" cy="493" r="11" fill="#9ba7ff"/>
+  <circle cx="360" cy="536" r="11" fill="#d7dadf"/>
+  <circle cx="257" cy="493" r="11" fill="#70c89a"/>
+  <circle cx="214" cy="390" r="11" fill="#f5c663"/>
+  <circle cx="257" cy="287" r="11" fill="#9ba7ff"/>
+
+  <text x="360" y="232" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">SUN</text>
+  <text x="522" y="395" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">MOON</text>
+  <text x="360" y="558" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ASC</text>
+  <text x="198" y="395" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">MC</text>
+
+  <text x="566" y="278" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">DAILY HOROSCOPE</text>
+  <text x="566" y="322" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Leo</text>
+  <text x="566" y="352" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="14">Tuesday, 10 December</text>
+
+  <rect x="566" y="378" width="218" height="82" rx="12" fill="#1d2023"/>
+  <text x="586" y="406" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">A confident decision today</text>
+  <text x="586" y="432" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">opens a meaningful new</text>
+  <text x="586" y="448" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">opportunity.</text>
+
+  <rect x="566" y="478" width="218" height="42" rx="21" fill="#ef6a47"/>
+  <text x="675" y="505" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Chat with astrologer</text>
+  <rect x="566" y="532" width="218" height="42" rx="21" fill="#24272b" stroke="#454a50"/>
+  <text x="675" y="559" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Start voice consultation</text>
+
+  <rect x="840" y="160" width="344" height="464" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="872" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Top astrologers</text>
+
+  <circle cx="900" cy="250" r="28" fill="#ef6a47" fill-opacity="0.18" stroke="#ef6a47" stroke-width="2"/>
+  <text x="900" y="257" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">AR</text>
+  <text x="944" y="246" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Acharya Rohan</text>
+  <text x="944" y="268" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">Vedic Astrology</text>
+  <text x="1156" y="250" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">Available</text>
+  <rect x="872" y="292" width="280" height="1" fill="#34383d"/>
+
+  <circle cx="900" cy="344" r="28" fill="#9ba7ff" fill-opacity="0.14" stroke="#9ba7ff" stroke-width="2"/>
+  <text x="900" y="351" fill="#9ba7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">MS</text>
+  <text x="944" y="340" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Meera Sharma</text>
+  <text x="944" y="362" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">Tarot &amp; Numerology</text>
+  <text x="1156" y="344" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">Available</text>
+  <rect x="872" y="386" width="280" height="1" fill="#34383d"/>
+
+  <text x="872" y="430" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">TODAY'S INSIGHTS</text>
+  <rect x="872" y="452" width="280" height="58" rx="12" fill="#111315"/>
+  <text x="890" y="477" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">Love</text>
+  <text x="1134" y="477" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">Good</text>
+  <text x="890" y="500" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">Communication brings clarity</text>
+
+  <rect x="872" y="522" width="280" height="58" rx="12" fill="#111315"/>
+  <text x="890" y="547" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">Career</text>
+  <text x="1134" y="547" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">Excellent</text>
+  <text x="890" y="570" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">A strong moment for decisions</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">BIRTH CHARTS · DAILY HOROSCOPE · LIVE ASTROLOGY CONSULTATION</text>
 </svg>
