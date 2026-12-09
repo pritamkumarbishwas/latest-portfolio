@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 
 import type { ChatProjectCardData } from "@/types/chat";
+import { ThemeAwareImage } from "@/components/theme-aware-image";
 
 export function ProjectToolCard({ project }: { project: ChatProjectCardData }) {
   return (
@@ -12,7 +12,7 @@ export function ProjectToolCard({ project }: { project: ChatProjectCardData }) {
       className="w-full overflow-hidden rounded-xl border border-border bg-card"
     >
       {project.cover ? (
-        <Image
+        <ThemeAwareImage
           src={project.cover}
           alt=""
           aria-hidden="true"

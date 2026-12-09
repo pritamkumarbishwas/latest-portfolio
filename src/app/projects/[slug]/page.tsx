@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { ThemeAwareImage } from "@/components/theme-aware-image";
 import { getProject, getProjects } from "@/lib/projects";
 import { pageMetadata } from "@/lib/seo";
 
@@ -83,7 +83,7 @@ export default async function CaseStudyPage({
           ))}
         </ul>
 
-        <Image
+        <ThemeAwareImage
           src={project.cover}
           alt=""
           aria-hidden="true"

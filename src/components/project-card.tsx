@@ -1,8 +1,8 @@
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/lib/projects";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/components/ui/link";
+import { ThemeAwareImage } from "@/components/theme-aware-image";
 
 export function ProjectCard({
   project,
@@ -13,7 +13,7 @@ export function ProjectCard({
 }) {
   return (
     <article className="relative flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card motion-safe:duration-200 motion-safe:transition-transform motion-safe:hover:-translate-y-1">
-      <Image
+      <ThemeAwareImage
         src={project.cover}
         alt=""
         aria-hidden="true"
