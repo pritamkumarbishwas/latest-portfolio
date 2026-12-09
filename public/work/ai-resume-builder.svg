@@ -1,42 +1,110 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title description">
   <title id="title">AI-powered resume builder</title>
-  <desc id="description">Resume editor and AI generation panel for creating ATS-friendly application materials.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131316"/>
-      <stop offset="1" stop-color="#0a0a0b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="220" cy="140" r="240" fill="#ff5a36" opacity="0.16"/>
-  <g stroke="#27272a" stroke-width="1">
-    <line x1="0" y1="540" x2="1280" y2="540"/>
-    <line x1="0" y1="420" x2="1280" y2="420"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
-  </g>
-  <g fill="#1c1c20" stroke="#3f3f46" stroke-width="2">
-    <rect x="320" y="160" width="360" height="420" rx="16"/>
-    <rect x="740" y="220" width="260" height="180" rx="16"/>
-    <rect x="740" y="430" width="260" height="150" rx="16"/>
-  </g>
-  <g stroke="#3f3f46" stroke-width="8" stroke-linecap="round">
-    <line x1="370" y1="240" x2="560" y2="240"/>
-    <line x1="370" y1="290" x2="620" y2="290"/>
-    <line x1="370" y1="340" x2="580" y2="340"/>
-    <line x1="370" y1="390" x2="610" y2="390"/>
-    <line x1="370" y1="440" x2="540" y2="440"/>
-    <line x1="370" y1="490" x2="600" y2="490"/>
-  </g>
-  <line x1="370" y1="290" x2="620" y2="290" stroke="#ff5a36" stroke-width="8" stroke-linecap="round"/>
-  <g fill="#ff5a36">
-    <path d="M 900 150 L 914 186 L 950 200 L 914 214 L 900 250 L 886 214 L 850 200 L 886 186 Z"/>
-    <path d="M 660 120 L 668 140 L 688 148 L 668 156 L 660 176 L 652 156 L 632 148 L 652 140 Z" opacity="0.7"/>
-  </g>
-  <g stroke="#27272a" stroke-width="8" stroke-linecap="round">
-    <line x1="770" y1="290" x2="940" y2="290"/>
-    <line x1="770" y1="340" x2="900" y2="340"/>
-    <line x1="770" y1="500" x2="940" y2="500"/>
-    <line x1="770" y1="540" x2="880" y2="540"/>
-  </g>
-  <text x="140" y="660" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="600" letter-spacing="1">AI Resume Builder</text>
+  <desc id="description">ATS-friendly resume editor with AI bullet rewrites, keyword matching, role tailoring, and application readiness scoring.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1080" cy="100" r="240" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="90" cy="650" r="190" fill="#ef6a47" fill-opacity="0.05"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <rect x="96" y="88" width="36" height="36" rx="10" fill="#ef6a47"/>
+  <path d="M106 112L114 104L122 108L116 96" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="109" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">AI Resume Builder</text>
+
+  <rect x="950" y="88" width="234" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <text x="1067" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Senior Frontend Engineer</text>
+
+  <rect x="96" y="160" width="220" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="198" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">AI EDITOR</text>
+
+  <rect x="128" y="224" width="156" height="54" rx="12" fill="#ef6a47" fill-opacity="0.12" stroke="#ef6a47"/>
+  <text x="146" y="247" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Experience</text>
+  <text x="146" y="266" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Rewrite &amp; tailor</text>
+
+  <rect x="128" y="290" width="156" height="54" rx="12" fill="#1d2023"/>
+  <text x="146" y="313" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Skills</text>
+  <text x="146" y="332" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Match job keywords</text>
+
+  <rect x="128" y="356" width="156" height="54" rx="12" fill="#1d2023"/>
+  <text x="146" y="379" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Projects</text>
+  <text x="146" y="398" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Add measurable impact</text>
+
+  <rect x="128" y="422" width="156" height="54" rx="12" fill="#1d2023"/>
+  <text x="146" y="445" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Summary</text>
+  <text x="146" y="464" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Improve positioning</text>
+
+  <rect x="128" y="488" width="156" height="54" rx="12" fill="#1d2023"/>
+  <text x="146" y="511" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">ATS Check</text>
+  <text x="146" y="530" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Format &amp; scan</text>
+
+  <rect x="128" y="566" width="156" height="36" rx="18" fill="#ef6a47"/>
+  <text x="206" y="590" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Generate resume</text>
+
+  <rect x="332" y="160" width="560" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+
+  <rect x="364" y="192" width="496" height="400" rx="12" fill="#f1f1ed"/>
+
+  <circle cx="412" cy="238" r="24" fill="#ef6a47" fill-opacity="0.14" stroke="#ef6a47" stroke-width="2"/>
+  <text x="412" y="244" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">PB</text>
+  <text x="448" y="232" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">PRITAM BISHWAS</text>
+  <text x="448" y="252" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="10">Frontend Engineer · React · TypeScript · Next.js</text>
+
+  <rect x="364" y="278" width="496" height="1" fill="#d0d2d2"/>
+  <text x="384" y="306" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">EXPERIENCE</text>
+
+  <text x="384" y="330" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Software Engineer · Definedge Securities</text>
+  <text x="826" y="330" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end">2025 – Present</text>
+  <rect x="384" y="342" width="314" height="7" rx="3.5" fill="#81868b"/>
+  <rect x="384" y="358" width="348" height="7" rx="3.5" fill="#81868b"/>
+  <rect x="384" y="374" width="286" height="7" rx="3.5" fill="#81868b"/>
+
+  <rect x="384" y="396" width="456" height="42" rx="8" fill="#ef6a47" fill-opacity="0.10" stroke="#ef6a47"/>
+  <text x="398" y="414" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700">AI IMPROVED</text>
+  <text x="398" y="429" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="10">Built 12 reusable components and reduced load time by 30%.</text>
+
+  <text x="384" y="462" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">PROJECTS</text>
+  <text x="384" y="486" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">AI Interview Coach</text>
+  <rect x="384" y="498" width="340" height="7" rx="3.5" fill="#81868b"/>
+  <rect x="384" y="514" width="292" height="7" rx="3.5" fill="#81868b"/>
+
+  <text x="384" y="548" fill="#17191c" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">SKILLS</text>
+  <rect x="384" y="560" width="82" height="20" rx="10" fill="#dfe3e5"/>
+  <text x="425" y="574" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle">React</text>
+  <rect x="474" y="560" width="104" height="20" rx="10" fill="#dfe3e5"/>
+  <text x="526" y="574" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle">TypeScript</text>
+  <rect x="586" y="560" width="86" height="20" rx="10" fill="#dfe3e5"/>
+  <text x="629" y="574" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle">Next.js</text>
+  <rect x="680" y="560" width="86" height="20" rx="10" fill="#dfe3e5"/>
+  <text x="723" y="574" fill="#62676d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle">Node.js</text>
+
+  <rect x="908" y="160" width="276" height="464" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="940" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Application score</text>
+
+  <circle cx="1046" cy="286" r="64" fill="#111315" stroke="#34383d" stroke-width="8"/>
+  <path d="M1046 222A64 64 0 1 1 996 312" fill="none" stroke="#ef6a47" stroke-width="8" stroke-linecap="round"/>
+  <text x="1046" y="280" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">92</text>
+  <text x="1046" y="306" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">ATS READY</text>
+
+  <text x="940" y="386" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">KEYWORD MATCH</text>
+  <text x="1152" y="386" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">89%</text>
+  <rect x="940" y="402" width="212" height="8" rx="4" fill="#34383d"/>
+  <rect x="940" y="402" width="189" height="8" rx="4" fill="#70c89a"/>
+
+  <text x="940" y="446" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">MEASURABLE IMPACT</text>
+  <text x="1152" y="446" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">Good</text>
+
+  <rect x="940" y="466" width="212" height="1" fill="#34383d"/>
+  <text x="940" y="496" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">JOBS MATCHED</text>
+  <text x="1152" y="496" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end">18</text>
+
+  <rect x="940" y="520" width="212" height="46" rx="23" fill="#ef6a47"/>
+  <text x="1046" y="549" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Download PDF</text>
+
+  <rect x="940" y="578" width="212" height="28" rx="14" fill="#24272b"/>
+  <text x="1046" y="597" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Tailored for React role</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">AI TAILORING · ATS OPTIMIZATION · KEYWORD MATCHING · PDF EXPORT</text>
 </svg>

@@ -1,31 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
   <title id="title">Clinic Voice Agent dashboard</title>
-  <desc id="description">Hindi and Hinglish voice receptionist interface showing live call analysis and appointment workflows.</desc>
-  <rect width="1280" height="720" rx="24" fill="#101b18"/>
-  <circle cx="1040" cy="120" r="220" fill="#1f493b" fill-opacity="0.65"/>
-  <circle cx="1120" cy="650" r="260" fill="#d8b75a" fill-opacity="0.12"/>
-  <rect x="80" y="80" width="1120" height="560" rx="20" stroke="#8fb4a2" stroke-opacity="0.24" stroke-width="2"/>
-  <rect x="120" y="120" width="720" height="480" rx="16" fill="#172820" stroke="#8fb4a2" stroke-opacity="0.35"/>
-  <rect x="156" y="156" width="648" height="56" rx="10" fill="#20382f"/>
-  <circle cx="184" cy="184" r="8" fill="#d8b75a"/>
-  <rect x="208" y="177" width="170" height="14" rx="7" fill="#d7e4dc" fill-opacity="0.78"/>
-  <rect x="156" y="242" width="280" height="224" rx="12" fill="#101b18" stroke="#8fb4a2" stroke-opacity="0.22"/>
-  <rect x="188" y="278" width="216" height="18" rx="9" fill="#d7e4dc" fill-opacity="0.82"/>
-  <rect x="188" y="320" width="168" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.7"/>
-  <rect x="188" y="354" width="194" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.45"/>
-  <rect x="188" y="388" width="148" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.45"/>
-  <rect x="188" y="422" width="112" height="28" rx="14" fill="#d8b75a"/>
-  <rect x="460" y="242" width="344" height="224" rx="12" fill="#101b18" stroke="#8fb4a2" stroke-opacity="0.22"/>
-  <path d="M502 390C532 390 532 330 562 330C592 330 592 412 622 412C652 412 652 300 682 300C712 300 712 368 742 368C772 368 772 346 802 346" stroke="#d8b75a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="502" y="278" width="152" height="18" rx="9" fill="#d7e4dc" fill-opacity="0.82"/>
-  <rect x="502" y="438" width="260" height="10" rx="5" fill="#8fb4a2" fill-opacity="0.28"/>
-  <rect x="502" y="456" width="210" height="10" rx="5" fill="#8fb4a2" fill-opacity="0.28"/>
-  <circle cx="944" cy="272" r="74" fill="#d8b75a" fill-opacity="0.16" stroke="#d8b75a" stroke-width="2"/>
-  <rect x="932" y="220" width="24" height="104" rx="12" fill="#d8b75a"/>
-  <rect x="914" y="238" width="60" height="68" rx="30" stroke="#d8b75a" stroke-width="8"/>
-  <path d="M944 312V340M920 340H968" stroke="#d8b75a" stroke-width="8" stroke-linecap="round"/>
-  <text x="944" y="390" fill="#d7e4dc" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">VOICE AI</text>
-  <text x="944" y="424" fill="#8fb4a2" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">LiveKit • Sarvam</text>
-  <text x="944" y="500" fill="#d7e4dc" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Clinic Reception</text>
-  <text x="944" y="536" fill="#8fb4a2" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Hindi / Hinglish</text>
+  <desc id="description">Hindi and Hinglish clinic receptionist with live call transcripts, verified appointments, call analysis, and an authenticated admin dashboard.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1080" cy="100" r="240" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="90" cy="650" r="190" fill="#ef6a47" fill-opacity="0.05"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <circle cx="118" cy="100" r="20" fill="#ef6a47"/>
+  <path d="M108 96C108 88 114 82 122 82C130 82 136 88 136 96V106C136 114 130 120 122 120H118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="150" y="109" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Clinic Voice Agent</text>
+
+  <rect x="938" y="88" width="246" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <circle cx="958" cy="105" r="6" fill="#70c89a"/>
+  <text x="974" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Call connected · Hindi</text>
+
+  <rect x="96" y="160" width="720" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="198" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LIVE CLINIC CALL</text>
+
+  <circle cx="188" cy="268" r="34" fill="#ef6a47" fill-opacity="0.16" stroke="#ef6a47" stroke-width="2"/>
+  <rect x="172" y="244" width="32" height="48" rx="16" fill="#ef6a47"/>
+  <path d="M188 292V306M176 306H200" fill="none" stroke="#ef6a47" stroke-width="4" stroke-linecap="round"/>
+  <text x="238" y="260" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Patient call</text>
+  <text x="238" y="282" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">00:02:18 · Live</text>
+
+  <rect x="128" y="318" width="656" height="112" rx="14" fill="#17191c" stroke="#34383d"/>
+  <text x="148" y="348" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PATIENT</text>
+  <text x="148" y="376" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">“Mujhe Dr. Sharma se kal ki appointment chahiye.”</text>
+  <text x="148" y="402" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">Hindi/Hinglish speech recognized</text>
+
+  <rect x="128" y="446" width="656" height="112" rx="14" fill="#17191c" stroke="#34383d"/>
+  <text x="148" y="476" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">CLINIC RECEPTIONIST</text>
+  <text x="148" y="504" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">“Dr. Sharma is available at 11:30 AM tomorrow.”</text>
+  <text x="148" y="532" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">Appointment availability verified from live clinic schedule</text>
+
+  <rect x="128" y="574" width="656" height="28" rx="14" fill="#24272b"/>
+  <rect x="128" y="574" width="438" height="28" rx="14" fill="#ef6a47"/>
+  <circle cx="566" cy="588" r="7" fill="#fff"/>
+  <text x="768" y="593" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end">Call duration</text>
+
+  <rect x="832" y="160" width="352" height="464" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="864" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Appointment confirmation</text>
+
+  <rect x="864" y="224" width="288" height="112" rx="14" fill="#111315"/>
+  <text x="884" y="252" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">DOCTOR</text>
+  <text x="884" y="278" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Dr. Sharma</text>
+  <text x="884" y="302" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">11:30 AM · Tomorrow</text>
+  <text x="1132" y="278" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">Verified</text>
+
+  <rect x="864" y="352" width="288" height="1" fill="#34383d"/>
+  <text x="864" y="382" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">CALL INSIGHTS</text>
+
+  <text x="864" y="414" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="13">Intent confidence</text>
+  <text x="1152" y="414" fill="#70c89a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">96%</text>
+  <rect x="864" y="428" width="288" height="8" rx="4" fill="#34383d"/>
+  <rect x="864" y="428" width="276" height="8" rx="4" fill="#70c89a"/>
+
+  <text x="864" y="466" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="13">Appointment status</text>
+  <text x="1152" y="466" fill="#ef6a47" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">Booked</text>
+
+  <text x="864" y="500" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="13">Booking reference</text>
+  <text x="1152" y="500" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end">CL-10482</text>
+
+  <rect x="864" y="524" width="288" height="46" rx="23" fill="#ef6a47"/>
+  <text x="1008" y="553" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Open admin dashboard</text>
+
+  <text x="864" y="596" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Transcript · Summary · Latency · Compliance</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">HINDI / HINGLISH VOICE · VERIFIED APPOINTMENTS · CALL ANALYSIS</text>
 </svg>

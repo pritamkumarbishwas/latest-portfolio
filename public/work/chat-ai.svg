@@ -1,39 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title description">
-  <title id="title">Chat AI conversation application</title>
-  <desc id="description">ChatGPT-style interface showing streamed AI conversations and persistent chat history.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131316"/>
-      <stop offset="1" stop-color="#0a0a0b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="1060" cy="560" r="240" fill="#ff5a36" opacity="0.16"/>
-  <g stroke="#27272a" stroke-width="1">
-    <line x1="0" y1="540" x2="1280" y2="540"/>
-    <line x1="0" y1="420" x2="1280" y2="420"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
-  </g>
-  <g fill="#1c1c20" stroke="#3f3f46" stroke-width="2">
-    <rect x="160" y="180" width="420" height="120" rx="24"/>
-    <rect x="700" y="260" width="420" height="120" rx="24"/>
-    <rect x="160" y="380" width="360" height="100" rx="24"/>
-  </g>
-  <path d="M 190 300 L 190 340 L 230 300 Z" fill="#1c1c20" stroke="#3f3f46" stroke-width="2"/>
-  <path d="M 1090 380 L 1090 420 L 1050 380 Z" fill="#1c1c20" stroke="#3f3f46" stroke-width="2"/>
-  <g stroke="#3f3f46" stroke-width="8" stroke-linecap="round">
-    <line x1="210" y1="230" x2="480" y2="230"/>
-    <line x1="210" y1="265" x2="400" y2="265"/>
-    <line x1="740" y1="310" x2="1010" y2="310"/>
-    <line x1="740" y1="345" x2="930" y2="345"/>
-    <line x1="200" y1="420" x2="440" y2="420"/>
-  </g>
-  <line x1="740" y1="345" x2="930" y2="345" stroke="#ff5a36" stroke-width="8" stroke-linecap="round"/>
-  <g fill="#ff5a36">
-    <circle cx="620" cy="530" r="10"/>
-    <circle cx="655" cy="530" r="10" opacity="0.7"/>
-    <circle cx="690" cy="530" r="10" opacity="0.45"/>
-    <path d="M 640 120 L 654 156 L 690 170 L 654 184 L 640 220 L 626 184 L 590 170 L 626 156 Z" opacity="0.85"/>
-  </g>
-  <text x="140" y="650" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="600" letter-spacing="1">Chat AI</text>
+  <title id="title">Chat AI multi-model assistant</title>
+  <desc id="description">A persistent AI chat workspace with conversation history, provider selection, streamed responses, retries, and markdown output.</desc>
+
+  <rect width="1280" height="720" fill="#111315"/>
+  <circle cx="1110" cy="82" r="220" fill="#ef6a47" fill-opacity="0.12"/>
+  <circle cx="116" cy="640" r="180" fill="#ef6a47" fill-opacity="0.06"/>
+
+  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#17191c" stroke="#3d4146" stroke-width="2"/>
+  <rect x="64" y="64" width="1152" height="72" rx="24" fill="#1d2023"/>
+  <path d="M64 116H1216V136H64Z" fill="#1d2023"/>
+
+  <rect x="96" y="88" width="36" height="36" rx="10" fill="#ef6a47"/>
+  <path d="M106 112L114 104L122 108L116 96" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="109" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Chat AI</text>
+
+  <rect x="950" y="88" width="234" height="34" rx="17" fill="#24272b" stroke="#454a50"/>
+  <circle cx="970" cy="105" r="6" fill="#70c89a"/>
+  <text x="986" y="111" fill="#d3d5d7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">GPT-4o · Connected</text>
+
+  <rect x="96" y="160" width="246" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="128" y="198" fill="#aeb2b7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">CONVERSATIONS</text>
+
+  <rect x="128" y="224" width="182" height="38" rx="19" fill="#ef6a47"/>
+  <text x="219" y="248" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">+ New chat</text>
+
+  <rect x="128" y="278" width="182" height="66" rx="12" fill="#ef6a47" fill-opacity="0.12" stroke="#ef6a47"/>
+  <text x="146" y="304" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">React architecture</text>
+  <text x="146" y="328" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">How should I structure...</text>
+
+  <rect x="128" y="356" width="182" height="66" rx="12" fill="#1d2023"/>
+  <text x="146" y="382" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">API design</text>
+  <text x="146" y="406" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">FastAPI middleware...</text>
+
+  <rect x="128" y="434" width="182" height="66" rx="12" fill="#1d2023"/>
+  <text x="146" y="460" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Interview preparation</text>
+  <text x="146" y="484" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Explain trade-offs...</text>
+
+  <rect x="128" y="512" width="182" height="66" rx="12" fill="#1d2023"/>
+  <text x="146" y="538" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">TypeScript types</text>
+  <text x="146" y="562" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11">Generic constraints...</text>
+
+  <rect x="358" y="160" width="586" height="464" rx="18" fill="#111315" stroke="#34383d" stroke-width="2"/>
+  <text x="390" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">React architecture</text>
+
+  <rect x="390" y="224" width="422" height="82" rx="14" fill="#24272b"/>
+  <text x="410" y="251" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">YOU</text>
+  <text x="410" y="278" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="14">How should I structure a large React application?</text>
+
+  <rect x="390" y="322" width="522" height="178" rx="14" fill="#17191c" stroke="#34383d"/>
+  <circle cx="420" cy="352" r="18" fill="#ef6a47"/>
+  <path d="M420 340L432 350L420 360L408 350Z" fill="#fff"/>
+  <text x="448" y="357" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">GPT-4o</text>
+  <text x="410" y="390" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13">Use feature-based folders and keep shared UI isolated:</text>
+
+  <rect x="410" y="406" width="482" height="74" rx="8" fill="#0f1113"/>
+  <text x="428" y="428" fill="#858b92" font-family="monospace, sans-serif" font-size="11">src/</text>
+  <text x="448" y="448" fill="#70c89a" font-family="monospace, sans-serif" font-size="11">features/</text>
+  <text x="448" y="468" fill="#9ba7ff" font-family="monospace, sans-serif" font-size="11">components/</text>
+
+  <rect x="390" y="520" width="522" height="72" rx="14" fill="#24272b" stroke="#454a50"/>
+  <text x="410" y="554" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="13">Ask a follow-up...</text>
+  <circle cx="882" cy="556" r="18" fill="#ef6a47"/>
+  <path d="M875 556H889M884 551L889 556L884 561" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="960" y="160" width="224" height="464" rx="18" fill="#1d2023" stroke="#34383d" stroke-width="2"/>
+  <text x="988" y="198" fill="#f2f2ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">AI provider</text>
+
+  <rect x="988" y="224" width="168" height="54" rx="12" fill="#ef6a47" fill-opacity="0.12" stroke="#ef6a47"/>
+  <circle cx="1010" cy="251" r="8" fill="#70c89a"/>
+  <text x="1028" y="256" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">OpenAI · GPT-4o</text>
+
+  <rect x="988" y="290" width="168" height="54" rx="12" fill="#111315"/>
+  <circle cx="1010" cy="317" r="8" fill="#858b92"/>
+  <text x="1028" y="322" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Groq · LLaMA 3</text>
+
+  <rect x="988" y="356" width="168" height="54" rx="12" fill="#111315"/>
+  <circle cx="1010" cy="383" r="8" fill="#858b92"/>
+  <text x="1028" y="388" fill="#d8dbde" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Mock provider</text>
+
+  <rect x="988" y="432" width="168" height="1" fill="#34383d"/>
+  <text x="988" y="462" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">SESSION SETTINGS</text>
+
+  <text x="988" y="492" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="13">Stream responses</text>
+  <rect x="1122" y="478" width="34" height="18" rx="9" fill="#ef6a47"/>
+  <circle cx="1146" cy="487" r="6" fill="#fff"/>
+
+  <text x="988" y="524" fill="#c8cbd0" font-family="Arial, Helvetica, sans-serif" font-size="13">Save history</text>
+  <rect x="1122" y="510" width="34" height="18" rx="9" fill="#ef6a47"/>
+  <circle cx="1146" cy="519" r="6" fill="#fff"/>
+
+  <text x="988" y="558" fill="#858b92" font-family="Arial, Helvetica, sans-serif" font-size="12">Messages stored in MongoDB</text>
+
+  <text x="64" y="686" fill="#858a91" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">MULTI-MODEL CHAT · STREAMING SSE · PERSISTENT HISTORY</text>
 </svg>
