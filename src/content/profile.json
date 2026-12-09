@@ -180,6 +180,30 @@
       ]
     },
     {
+      "title": "Clinic Voice Agent",
+      "slug": "clinic-voice-agent",
+      "summary": "Real-time Hindi/Hinglish voice receptionist for clinics, with LiveKit conversations, verified appointment management, call analysis, and an authenticated admin dashboard.",
+      "cover": "/work/clinic-voice-agent.svg",
+      "techStack": [
+        "React",
+        "Redux Toolkit",
+        "LiveKit",
+        "FastAPI",
+        "Python",
+        "Sarvam AI",
+        "MongoDB",
+        "Docker"
+      ],
+      "highlights": [
+        "Built a real-time Hindi/Hinglish clinic receptionist with LiveKit, Sarvam STT/TTS, natural barge-in, and explicit voice interruption.",
+        "Implemented doctor availability checks plus appointment booking, lookup, cancellation, and rescheduling with booking-reference and phone verification.",
+        "Designed clinic-aware prompts from live MongoDB profile and doctor data, with verified fallbacks that prevent unconfirmed bookings from being presented as successful.",
+        "Persisted call transcripts, post-call summaries, intent and sentiment analysis, compliance flags, provider errors, and per-stage voice latency in MongoDB.",
+        "Created a protected admin dashboard for JWT-cookie authentication, call logs, appointments, clinic profile editing, knowledge uploads, and latency reports.",
+        "Added benchmark runs and p50/p95/p99 latency reporting, optional RAG retrieval, deterministic analysis fallback, and CI-ready Pytest, Ruff, frontend, Docker, and GitHub Actions coverage."
+      ]
+    },
+    {
       "title": "Chat AI",
       "slug": "chat-ai",
       "summary": "Full-stack ChatGPT-style application where users chat with multiple LLMs, with streamed responses, persistent conversation history, and a responsive interface.",

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" rx="24" fill="#101b18"/>
+  <circle cx="1040" cy="120" r="220" fill="#1f493b" fill-opacity="0.65"/>
+  <circle cx="1120" cy="650" r="260" fill="#d8b75a" fill-opacity="0.12"/>
+  <rect x="80" y="80" width="1120" height="560" rx="20" stroke="#8fb4a2" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="120" y="120" width="720" height="480" rx="16" fill="#172820" stroke="#8fb4a2" stroke-opacity="0.35"/>
+  <rect x="156" y="156" width="648" height="56" rx="10" fill="#20382f"/>
+  <circle cx="184" cy="184" r="8" fill="#d8b75a"/>
+  <rect x="208" y="177" width="170" height="14" rx="7" fill="#d7e4dc" fill-opacity="0.78"/>
+  <rect x="156" y="242" width="280" height="224" rx="12" fill="#101b18" stroke="#8fb4a2" stroke-opacity="0.22"/>
+  <rect x="188" y="278" width="216" height="18" rx="9" fill="#d7e4dc" fill-opacity="0.82"/>
+  <rect x="188" y="320" width="168" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.7"/>
+  <rect x="188" y="354" width="194" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.45"/>
+  <rect x="188" y="388" width="148" height="12" rx="6" fill="#8fb4a2" fill-opacity="0.45"/>
+  <rect x="188" y="422" width="112" height="28" rx="14" fill="#d8b75a"/>
+  <rect x="460" y="242" width="344" height="224" rx="12" fill="#101b18" stroke="#8fb4a2" stroke-opacity="0.22"/>
+  <path d="M502 390C532 390 532 330 562 330C592 330 592 412 622 412C652 412 652 300 682 300C712 300 712 368 742 368C772 368 772 346 802 346" stroke="#d8b75a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="502" y="278" width="152" height="18" rx="9" fill="#d7e4dc" fill-opacity="0.82"/>
+  <rect x="502" y="438" width="260" height="10" rx="5" fill="#8fb4a2" fill-opacity="0.28"/>
+  <rect x="502" y="456" width="210" height="10" rx="5" fill="#8fb4a2" fill-opacity="0.28"/>
+  <circle cx="944" cy="272" r="74" fill="#d8b75a" fill-opacity="0.16" stroke="#d8b75a" stroke-width="2"/>
+  <rect x="932" y="220" width="24" height="104" rx="12" fill="#d8b75a"/>
+  <rect x="914" y="238" width="60" height="68" rx="30" stroke="#d8b75a" stroke-width="8"/>
+  <path d="M944 312V340M920 340H968" stroke="#d8b75a" stroke-width="8" stroke-linecap="round"/>
+  <text x="944" y="390" fill="#d7e4dc" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">VOICE AI</text>
+  <text x="944" y="424" fill="#8fb4a2" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">LiveKit • Sarvam</text>
+  <text x="944" y="500" fill="#d7e4dc" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Clinic Reception</text>
+  <text x="944" y="536" fill="#8fb4a2" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Hindi / Hinglish</text>
+</svg>
