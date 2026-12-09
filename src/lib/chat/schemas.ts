@@ -48,6 +48,7 @@ const projectSchema = z.strictObject({
   highlights: z.array(z.string().min(1)).min(1),
 });
 
+
 const skillGroupSchema = z.strictObject({
   category: z.string().min(1),
   skills: z.array(z.string().min(1)).min(1),
