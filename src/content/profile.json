@@ -213,6 +213,7 @@
       "summary": "Real-time Hindi/Hinglish voice receptionist for clinics, with LiveKit conversations, verified appointment management, call analysis, and an authenticated admin dashboard.",
       "cover": "/work/clinic-voice-agent.svg",
       "liveUrl": "https://clinic-voice-agent-beta.vercel.app/",
+      "repoUrl": "https://github.com/pritamkumarbishwas/clinic-voice-agent",
       "techStack": [
         "React",
         "Redux Toolkit",
